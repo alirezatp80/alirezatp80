@@ -1,114 +1,52 @@
-<!-- ================= HEADER ================= -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D47A1,100:2196F3&height=180&section=header&text=ALIREZA%20TASHANI&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=Python%20Developer%20%7C%20Web%20Scraping&descSize=17&descAlignY=70&descColor=E3F2FD" width="100%" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Python+Developer;Web+Scraping+Enthusiast;Always+Learning+New+Things" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hello! I'm **Alireza Tashani**, a Python Developer interested in building practical tools, extracting web data, and developing efficient automation solutions.
-
-- 🐍 Focused on Python development
-- 🌐 Interested in Web Scraping and Data Extraction
-- ⚡ Exploring concurrency and performance optimization
-- 📚 Constantly learning and improving my skills
-- 🎯 Interested in solving real-world problems through code
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,html,css&theme=light" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Requests-2196F3?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/BeautifulSoup-1565C0?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JSON-0D47A1?style=for-the-badge&logo=json&logoColor=white" />
-<img src="https://img.shields.io/badge/Threading-1976D2?style=for-the-badge&logo=python&logoColor=white" />
-
-</div>
-
----
-
-## 📂 Featured Projects
+## 🚀 Featured Projects
 
 ### 🌐 Web Scraping
 
-<div align="center">
-<img src="https://img.shields.io/badge/WEB-SCRAPING-1565C0?style=for-the-badge&logo=python&logoColor=white" />
-</div>
+\<div align="center">
 
-| Project | Description | Repository |
-|:---|:---|:---:|
-| 🔹 Project 01 | Web Scraping Project 01 | [View →](YOUR_PROJECT_1_LINK) |
-| 🔹 Project 02 | Web Scraping Project 02 | [View →](YOUR_PROJECT_2_LINK) |
-| 🔹 Project 03 | Web Scraping Project 03 | [View →](YOUR_PROJECT_3_LINK) |
+\<table>
+\<tr>
+\<td width="50%" align="center">
 
-### 🐍 Python Development
+\<a href="YOUR_PROJECT_1_LINK">
+\<img src="YOUR_PROJECT_1_BANNER" width="100%" alt="Project 01"/>
+\</a>
 
-| Project | Description | Repository |
-|:---|:---|:---:|
-| 🔹 Project 01 | Python Application | [View →](YOUR_PYTHON_PROJECT_LINK) |
+\<h3>🎬 Movie Scraper\</h3>
 
-### ⚙️ Automation
+\<p>A Python scraper for collecting movie information, ratings, and details.\</p>
 
-| Project | Description | Repository |
-|:---|:---|:---:|
-| 🔹 Project 01 | Automation Tools | [View →](YOUR_AUTOMATION_PROJECT_LINK) |
+\<a href="YOUR_PROJECT_1_LINK">
+\<img src="[https://img.shields.io/badge/View%20Project-1565C0?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Project-1565C0?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
----
+\</td>
 
-## 📊 GitHub Statistics
+\<td width="50%" align="center">
 
-<div align="center">
+\<a href="YOUR_PROJECT_2_LINK"> \<img src="YOUR_PROJECT_2_BANNER" width="100%" alt="Project 02"/> \</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&title_color=1565C0&icon_color=2196F3&text_color=333333&border_color=BBDEFB" />
+\<h3>📚 Book Scraper\</h3>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=default&title_color=1565C0&text_color=333333&border_color=BBDEFB" />
+\<p>An efficient scraper for collecting book data using concurrent requests.\</p>
 
-</div>
+\<a href="YOUR_PROJECT_2_LINK"> \<img src="[https://img.shields.io/badge/View%20Project-1565C0?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Project-1565C0?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
----
+\</td> \</tr>
 
-## 📈 Contribution Activity
+\<tr>
+\<td width="50%" align="center">
 
-<div align="center">
+\<a href="YOUR_PROJECT_3_LINK">
+\<img src="YOUR_PROJECT_3_BANNER" width="100%" alt="Project 03"/>
+\</a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=ffffff&color=1565c0&line=2196f3&point=0d47a1&area=true&hide_border=true" width="100%" />
+\<h3>🎥 Series Scraper\</h3>
 
-</div>
+\<p>A web scraper for extracting series information, posters, and metadata.\</p>
 
----
+\<a href="YOUR_PROJECT_3_LINK"> \<img src="[https://img.shields.io/badge/View%20Project-1565C0?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Project-1565C0?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-## 📫 Connect With Me
+\</td> \</tr> \</table>
 
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-1565C0?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2196F3,100:0D47A1&height=70&section=footer" width="100%" />
-
-**Building. Learning. Improving.**
-
-<sub>Thanks for visiting my profile! ⭐</sub>
-
-</div>
+\</div>
